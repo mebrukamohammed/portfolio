@@ -56,7 +56,7 @@ export default function Home() {
           <div className="image-decoration"></div>
 
           <Image
-            src="/Arteta.png"
+            src="/mebruka2.jpg"
             alt="Mebruka's profile picture"
             width={440}
             height={440}

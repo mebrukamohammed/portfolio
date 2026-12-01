@@ -11,7 +11,7 @@ const allProjects = [
     title: "SocialHub",
     description:
       "A social networking application where users can share thoughts, publish posts, and interact with other people.",
-    image: "/Arteta.png",
+    image: "/social.jpg",
     category: "React",
     href: "https://github.com/mebrukamohammed",
   },
@@ -38,7 +38,7 @@ const allProjects = [
     title: "Color Palette Generator",
     description:
       "A simple application for generating and exploring color hex codes.",
-    image: "/Arteta.png",
+    image: "/color.jpg",
     category: "HTML/CSS/JS",
     href: "https://github.com/mebrukamohammed/color-pallete-generator",
   },
@@ -47,7 +47,7 @@ const allProjects = [
     title: "Quiz App",
     description:
       "A quiz platform that presents general knowledge questions and evaluates user answers.",
-    image: "/Arteta.png",
+    image: "/quiz.jpg",
     category: "HTML/CSS/JS",
     href: "https://github.com/mebrukamohammed/quiz-app",
   },
@@ -65,7 +65,7 @@ const allProjects = [
     title: "Movie Base",
     description:
       "A React application for searching movies and saving favorites.",
-    image: "/Arteta.png",
+    image: "/black.jpg",
     category: "React",
     href: "https://github.com/mebrukamohammed/movie-app-react",
   },
@@ -74,7 +74,7 @@ const allProjects = [
     title: "Reading Evaluation — NVIDIA",
     description:
       "A children's reading evaluator using speech recognition and pronunciation assessment.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Python",
     href: "https://gist.github.com/mebrukamohammed/270b94a51afee66f7c0f8739720bd257",
   },
@@ -83,7 +83,7 @@ const allProjects = [
     title: "Reading Evaluation — Meta",
     description:
       "A children's reading evaluator using Meta's Wav2Vec model with engineered scoring layers.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Python",
     href: "https://gist.github.com/mebrukamohammed/e4e3f97ee2b9b049043e0ba7516f6f0f",
   },
@@ -92,7 +92,7 @@ const allProjects = [
     title: "Next Game Level Predictor",
     description:
       "A supervised learning engine that predicts the appropriate game level for a student.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Supervised Learning",
     href: "https://gist.github.com/mebrukamohammed/110df967fcd26a7b84a0a854c2a7cf9b",
   },
@@ -101,7 +101,7 @@ const allProjects = [
     title: "Churn Predictor",
     description:
       "An XGBoost classification model that categorizes churn probability as high, medium, or low.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Supervised Learning",
     href: "https://gist.github.com/mebrukamohammed/ea7df510e1e6208a0421c56cc497dc81",
   },
@@ -110,7 +110,7 @@ const allProjects = [
     title: "E-learning Adoption Predictor",
     description:
       "A Random Forest classifier that predicts the probability of a school adopting e-learning.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Supervised Learning",
     href: "https://gist.github.com/mebrukamohammed/1f51dca7df7c3649535cb976cef06b3b",
   },
@@ -119,7 +119,7 @@ const allProjects = [
     title: "Nginx Data Analysis",
     description:
       "An analytical project exploring production application Nginx report logs.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Data Analysis",
     href: null,
   },
@@ -128,7 +128,7 @@ const allProjects = [
     title: "Mama Africa",
     description:
       "A children's geography game exploring African countries and their cultures.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Game Design",
     href: "https://docs.google.com/document/d/1QR9IQgnW2aW_eT_0IKZSz_46KAeoWit1Ttsehp4NLnw/edit?usp=sharing",
   },
@@ -137,7 +137,7 @@ const allProjects = [
     title: "Parrot Game",
     description:
       "A children's reading and pronunciation evaluation game integrated into the Kokeb Temari learning platform.",
-    image: "/Arteta.png",
+   image: "/black.jpg",
     category: "Python",
     href: "https://play.google.com/store/apps/details?id=com.kokebtemari.app&pli=1",
   },

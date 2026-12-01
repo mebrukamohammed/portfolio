@@ -28,7 +28,7 @@ import Image from "next/image";
           {/* Slide 1 */}
           <div className="flex-[0_0_100%] min-w-0 flex justify-center items-center p-4">
             <Image
-              src="/Arteta.png"
+              src="/mebruka.jpg"
               alt="Profile picture"
               width={400}
               height={400}
@@ -39,7 +39,7 @@ import Image from "next/image";
           {/* Slide 2 */}
           <div className="flex-[0_0_100%] min-w-0 flex justify-center items-center p-4">
             <Image
-              src="/Arteta.png"
+              src="/mebruka2.jpg"
               alt="Testimonial"
               width={400}
               height={400}
@@ -48,7 +48,7 @@ import Image from "next/image";
           </div>
              <div className="flex-[0_0_100%] min-w-0 flex justify-center items-center p-4">
             <Image
-              src="/Arteta.png"
+              src="/mebruka3.jpg"
               alt="Testimonial"
               width={400}
               height={400}
@@ -57,7 +57,7 @@ import Image from "next/image";
           </div>
              <div className="flex-[0_0_100%] min-w-0 flex justify-center items-center p-4">
             <Image
-              src="/Arteta.png"
+              src="/mebruka2.jpg"
               alt="Testimonial"
               width={400}
               height={400}
@@ -66,7 +66,7 @@ import Image from "next/image";
           </div>
              <div className="flex-[0_0_100%] min-w-0 flex justify-center items-center p-4">
             <Image
-              src="/Arteta.png"
+              src="/mebruka3.jpg"
               alt="Testimonial"
               width={400}
               height={400}
